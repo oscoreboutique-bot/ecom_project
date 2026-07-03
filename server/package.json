@@ -4,6 +4,7 @@
   "type": "module",
   "scripts": {
     "start": "node index.js",
+    "dev": "node index.js",
     "seed-admin": "node seedAdmin.js",
     "seed-products": "node seedProducts.js",
     "clear-products": "node clearProducts.js"

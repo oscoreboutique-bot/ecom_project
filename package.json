@@ -6,6 +6,7 @@
   "scripts": {
     "build": "vite build",
     "dev": "vite",
+    "vercel-build": "vite build",
     "clear-products": "cd server && npm run clear-products"
   },
   "dependencies": {
